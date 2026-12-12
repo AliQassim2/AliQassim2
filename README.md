@@ -18,6 +18,7 @@ I'm a **full-stack developer** whose home ground is **Laravel + Vue**. I build c
 - 🛠️ **What I build:** management systems (schools, institutes, documents), e-commerce stores, SaaS platforms
 - ⚙️ **How I work:** clean architecture, feature tests, permissions and multi-tenant scoping, Dockerized deployments
 - 🧠 **Problem solving:** C++ / C and Python on [NeetCode](https://github.com/AliQassim2/neetcode-submissions)
+- 🤝 **Open source:** contributor to [laravel/rust-framework](https://github.com/laravel/rust-framework) — merged [#907](https://github.com/laravel/rust-framework/pull/907) (Windows dependency error locations)
 - 🌱 **Exploring:** Rust, Java + Spring, Python + Django, AI integrations
 
 ## Core stack
