@@ -18,7 +18,7 @@ I'm a **full-stack developer** whose home ground is **Laravel + Vue**. I build c
 - 🛠️ **What I build:** management systems (schools, institutes, documents), e-commerce stores, SaaS platforms
 - ⚙️ **How I work:** clean architecture, feature tests, permissions and multi-tenant scoping, Dockerized deployments
 - 🧠 **Problem solving:** C++ / C and Python on [NeetCode](https://github.com/AliQassim2/neetcode-submissions)
-- 🌱 **Exploring:** Rust (porting Laravel ideas to Rust), Java + Spring, Python + Django, AI integrations
+- 🌱 **Exploring:** Rust, Java + Spring, Python + Django, AI integrations
 
 ## Core stack
 
@@ -51,11 +51,9 @@ I'm a **full-stack developer** whose home ground is **Laravel + Vue**. I build c
 | :--- | :--- | :--- |
 | 🏫 [**QalamSystem**](https://github.com/AliQassim2/QalamSystem) | School management system: schools, stages, classes, teachers, students and grades | Laravel |
 | 📚 [**ILLS**](https://github.com/AliQassim2/ILLS) | Interactive learning platform with stories, comments, likes and quizzes | Laravel |
-| 🦀 [**rust-framework**](https://github.com/AliQassim2/rust-framework) | A Laravel-style web application framework implemented in Rust | Rust |
-| 🗂️ [**laravel-medialibrary-rust**](https://github.com/AliQassim2/laravel-medialibrary-rust) | Associate files with application models, Laravel media-library style, in Rust | Rust |
 | 🛡️ [**FlowGuard**](https://github.com/AliQassim2/FlowGuard) | Per-application bandwidth monitor, speed limiter and QoS for Windows | C# · .NET |
 | ✍️ [**chronicle**](https://github.com/AliQassim2/chronicle) | Story writing platform with a rich-text editor and an AI writing assistant | Next.js · PocketBase · Gemini |
-| 🎓 [**SSA**](https://github.com/AliQassim2/SSA) | Barcode-based student attendance system that replaces manual tracking | Web |
+| 🎓 [**SSA**](https://github.com/AliQassim2/SSA) | Barcode-based student attendance desktop app (university project; versions in branches `version-1`…`version-4`) | C# · WinForms · SQLite |
 | ✅ [**testcase-tracker**](https://github.com/AliQassim2/testcase-tracker) | Checklist-based test case tracker with auto-save and persistence | Node.js · Express · PostgreSQL |
 | 💼 [**PAMS**](https://github.com/AliQassim2/PAMS) | Project and payment management desktop application | C# · WinForms |
 
